@@ -3,7 +3,6 @@
 Senior creative and multimedia designer in Cannock, Staffordshire, who also builds small tools to take the friction out of everyday work.
 
 📍 Cannock, Staffordshire, UK
-🟢 Available for freelance projects and full-time roles (UK-based, open to remote)
 
 ## What I do
 
@@ -17,9 +16,9 @@ Senior creative and multimedia designer in Cannock, Staffordshire, who also buil
 
 ## Selected projects
 
-- **[Auto Folder Creator](https://github.com/tlowndes/auto-folder-creator)**: Windows desktop app, grown from an old Python script. Pick a project type and name, and it builds the folder structure, a Word brief and template files with a shared job number.
+- **[Auto Folder Creator](https://github.com/tlowndes/Auto-folder-creation/tree/desktop-app)**: Windows desktop app, grown from an old Python script. Pick a project type and name, and it builds the folder structure, a Word brief and template files with a shared job number.
 - **[Folder Tidy](https://github.com/tlowndes/folder-tidy)**: Windows app that cleans up unwanted folders, sorts finished downloads and lets you undo any action for 30 days. Built with Electron and Node.js.
-- **[Vault Capture](https://github.com/tlowndes/vault-capture)**: Android app for adding tasks and saving links straight into Obsidian from the phone's share sheet. Built with Jetpack Compose.
+- **[Flight Deck](https://github.com/tlowndes/ObsidianCapture)** (formerly Vault Capture): daily home screen for tasks, focus, habits and reading, built on an Obsidian vault. Android app built with Jetpack Compose, plus a Windows app.
 
 More design, video and branding work at [tomlowndes.co.uk](https://tomlowndes.co.uk).
 
