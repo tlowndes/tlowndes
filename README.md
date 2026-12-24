@@ -19,7 +19,6 @@ Design lead in Cannock, Staffordshire, who also builds small tools to take the f
 - **[Auto Folder Creator](https://github.com/tlowndes/Auto-folder-creation/tree/desktop-app)**: Windows desktop app, grown from an old Python script. Pick a project type and name, and it builds the folder structure, a Word brief and template files with a shared job number.
 - **[Folder Tidy](https://github.com/tlowndes/folder-tidy)**: Windows app that cleans up unwanted folders, sorts finished downloads and lets you undo any action for 30 days. Built with Electron and Node.js.
 - **[Flight Deck](https://github.com/tlowndes/ObsidianCapture)** (formerly Vault Capture): daily home screen for tasks, focus, habits and reading, built on an Obsidian vault. Android app built with Jetpack Compose, plus a Windows app.
-
 - **[Piholegotchi](https://github.com/tlowndes/Piholegotchi)**: e-ink screen on a Raspberry Pi that shows how many ads the house has blocked, what's playing and when the bins go out.
 - **[Vinyl Pi](https://github.com/tlowndes/vinylpi)**: streams a USB turntable around the house from a Raspberry Pi, with a web player and an Android app.
 
