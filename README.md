@@ -1,6 +1,6 @@
 # Hi, I'm Tom Lowndes
 
-Senior creative and multimedia designer in Cannock, Staffordshire, who also builds small tools to take the friction out of everyday work.
+Design lead in Cannock, Staffordshire, who also builds small tools to take the friction out of everyday work.
 
 📍 Cannock, Staffordshire, UK
 
