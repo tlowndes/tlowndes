@@ -22,7 +22,6 @@ Design lead in Cannock, Staffordshire, who also builds small tools to take the f
 
 - **[Piholegotchi](https://github.com/tlowndes/Piholegotchi)**: e-ink screen on a Raspberry Pi that shows how many ads the house has blocked, what's playing and when the bins go out.
 - **[Vinyl Pi](https://github.com/tlowndes/vinylpi)**: streams a USB turntable around the house from a Raspberry Pi, with a web player and an Android app.
-- **[Second Look](https://github.com/tlowndes/second-look)**: accessibility checks and an AI design critique for one UI screen. Contrast and touch targets are measured in code, not guessed. Built with Next.js and TypeScript.
 
 More design, video and branding work at [tomlowndes.co.uk](https://tomlowndes.co.uk).
 
